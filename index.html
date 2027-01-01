@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>90+1: Football Career — Official Site</title>
+  <meta name="description" content="Play decisive 3D football moments. 19 leagues, 302 clubs, live social media, custom 3D boot brand, and zero pay-to-win." />
+  <link rel="icon" href="icon.png" />
+  <style>
+    :root { --bg:#070F1A; --card:#0D1828; --em:#19E786; --ink:#F5F7FA; --mut:rgba(245,247,250,0.72); --line:rgba(25,231,134,0.26); }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { background:radial-gradient(ellipse 80% 45% at 50% 0%, rgba(25,231,134,0.14), transparent 62%), var(--bg); color:var(--ink); font-family:'Segoe UI',system-ui,-apple-system,sans-serif; line-height:1.55; }
+    .wrap { max-width:1160px; margin:0 auto; padding:28px 22px 80px; }
+    nav { display:flex; align-items:center; justify-content:space-between; gap:16px; padding-bottom:24px; flex-wrap:wrap; }
+    .logo { display:flex; align-items:center; gap:14px; text-decoration:none; color:var(--ink); }
+    .logo img { width:52px; height:52px; border-radius:14px; border:1.5px solid var(--line); box-shadow:0 0 22px rgba(25,231,134,0.25); }
+    .logo b { font-size:28px; font-weight:900; font-style:italic; letter-spacing:-1px; }
+    .logo b span { color:var(--em); }
+    .nav-links { display:flex; align-items:center; gap:18px; flex-wrap:wrap; }
+    .nav-links a { color:var(--mut); text-decoration:none; font-size:14px; font-weight:700; }
+    .nav-links a:hover { color:var(--em); }
+    .lang-sw button { cursor:pointer; background:rgba(255,255,255,0.05); color:var(--ink); border:1px solid rgba(255,255,255,0.15); padding:6px 12px; border-radius:999px; font-weight:800; font-size:12px; margin-left:4px; }
+    .lang-sw button.on { background:var(--em); color:#06131D; border-color:var(--em); }
+    .hero { display:grid; grid-template-columns:repeat(auto-fit,minmax(320px,1fr)); gap:34px; align-items:center; padding:38px 34px; background:var(--card); border:1px solid var(--line); border-radius:28px; box-shadow:0 28px 70px rgba(0,0,0,0.5); }
+    .pill { display:inline-block; padding:6px 14px; border-radius:999px; background:rgba(25,231,134,0.14); border:1px solid rgba(25,231,134,0.45); color:var(--em); font-size:12px; font-weight:800; letter-spacing:1.5px; margin-bottom:14px; }
+    .hero h1 { font-size:clamp(34px,5vw,54px); font-weight:900; font-style:italic; line-height:0.98; letter-spacing:-1.5px; text-transform:uppercase; }
+    .hero h1 span { color:var(--em); }
+    .hero p { color:var(--mut); font-size:16.5px; margin-top:16px; }
+    .ctas { display:flex; flex-wrap:wrap; gap:12px; margin-top:24px; }
+    .btn { display:inline-flex; align-items:center; gap:10px; padding:13px 24px; border-radius:14px; font-weight:800; font-size:14.5px; text-decoration:none; transition:transform .15s; }
+    .btn:hover { transform:translateY(-2px); }
+    .btn.pri { background:var(--em); color:#06131D; box-shadow:0 12px 28px rgba(25,231,134,0.32); }
+    .btn.sec { background:rgba(255,255,255,0.06); color:var(--ink); border:1px solid rgba(255,255,255,0.16); }
+    .hero-img { width:100%; border-radius:18px; border:1px solid rgba(255,255,255,0.14); box-shadow:0 18px 46px rgba(0,0,0,0.6); }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:18px; margin-top:34px; }
+    .fcard { background:var(--card); border:1px solid rgba(255,255,255,0.08); border-radius:20px; padding:22px; }
+    .fcard b { display:block; color:var(--em); font-size:17px; font-style:italic; margin-bottom:6px; text-transform:uppercase; }
+    .fcard p { color:var(--mut); font-size:14px; }
+    footer { margin-top:54px; padding-top:24px; border-top:1px solid rgba(255,255,255,0.09); display:flex; flex-wrap:wrap; justify-content:space-between; gap:16px; font-size:13.5px; color:var(--mut); }
+    footer a { color:var(--em); text-decoration:none; margin-right:18px; font-weight:700; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a class="logo" href="index.html"><img src="icon.png" alt="90+1" /><b>90<span>+1</span></b></a>
+      <div class="nav-links">
+        <a href="support.html" id="navSup">Destek &amp; SSS</a>
+        <a href="privacy.html" id="navPriv">Gizlilik Politikası</a>
+        <div class="lang-sw">
+          <button id="btnTr" class="on" onclick="setL('tr')">TR</button>
+          <button id="btnEn" onclick="setL('en')">EN</button>
+        </div>
+      </div>
+    </nav>
+
+    <div class="hero">
+      <div>
+        <span class="pill" id="hPill">19 LİG · 302 KULÜP · SIFIR P2W</span>
+        <h1 id="hTitle">KENDİ HİKÂYENİ <span>90+1’DE</span> YAZ</h1>
+        <p id="hDesc">16 yaşında seçmelerden çık, maçın kaderini belirleyen 3B kritik anlarda kontrolü ele al. Yaşayan sosyal medya, kendi çizdiğin 3B krampon markan ve gece 1v1 sokak kafesi tek oyunda.</p>
+        <div class="ctas">
+          <a class="btn pri" href="#stores" id="ctaIos">App Store / TestFlight</a>
+          <a class="btn sec" href="#stores" id="ctaAnd">Google Play</a>
+        </div>
+      </div>
+      <div><img class="hero-img" id="heroImg" src="hero-tr.png" alt="90+1 Gameplay" /></div>
+    </div>
+
+    <div class="grid" id="featGrid"></div>
+
+    <footer>
+      <div>© 2027 90+1 Football Career. All rights reserved.</div>
+      <div>
+        <a href="privacy.html" id="ftPriv">Gizlilik Politikası / Privacy Policy</a>
+        <a href="support.html" id="ftSup">Destek / Support</a>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    const DATA = {
+      tr: {
+        sup:'Destek & SSS', priv:'Gizlilik Politikası',
+        pill:'19 LİG · 302 KULÜP · SIFIR P2W',
+        title:'KENDİ HİKÂYENİ <span>90+1’DE</span> YAZ',
+        desc:'16 yaşında seçmelerden çık, maçın kaderini belirleyen 3B kritik anlarda kontrolü ele al. Yaşayan sosyal medya, kendi çizdiğin 3B krampon markan ve gece 1v1 sokak kafesi tek oyunda.',
+        img:'hero-tr.png',
+        feats:[
+          ['3B Kritik Maç Anları','Falsolu frikikler, 1v1 çalımlar, ara pasları ve korner kafa vuruşlarında kontrol doğrudan sende.'],
+          ['Yaşayan Sosyal Medya','Attığın golün gerçek 3B fotoğrafı maç sonu sosyal akışa düşer, taraftarlar canlı tepki verir.'],
+          ['Kendi Krampon Markan','Logonu parmağınla çiz, markanı kur ve maçlarda kendi 3B kramponlarınla sahaya çık.'],
+          ['%100 Adil · Sıfır P2W','Enerji beklemesi yok, şans kutusu yok, parayla oyuncu gücü satılmaz. Çevrimdışı oynanabilir.'],
+        ]
+      },
+      en: {
+        sup:'Support & FAQ', priv:'Privacy Policy',
+        pill:'19 LEAGUES · 302 CLUBS · ZERO P2W',
+        title:'WRITE YOUR STORY IN <span>90+1</span>',
+        desc:'Start at 16 on Tryout Day and take direct 3D control in decisive match moments. Living social media with real goal photos, your own hand-drawn 3D boot brand, and night 1v1 street cages.',
+        img:'hero-en.png',
+        feats:[
+          ['Decisive 3D Gameplay','Magnus-curve free kicks, timed 1v1 skill moves, through-balls, and match-winning strikes.'],
+          ['Living Social Feed','Your real 3D match goal photo hits social media right after the whistle as fans react live.'],
+          ['Draw Your Boot Brand','Sketch your custom logo by hand and wear it live on your 3D boots on matchday.'],
+          ['100% Fair · Zero P2W','No energy timers, no loot boxes, no purchasable OVR stats. Fully playable offline.'],
+        ]
+      }
+    };
+    function setL(l) {
+      const d = DATA[l];
+      document.documentElement.lang = l;
+      document.getElementById('btnTr').classList.toggle('on', l==='tr');
+      document.getElementById('btnEn').classList.toggle('on', l==='en');
+      document.getElementById('navSup').textContent = d.sup;
+      document.getElementById('navPriv').textContent = d.priv;
+      document.getElementById('hPill').textContent = d.pill;
+      document.getElementById('hTitle').innerHTML = d.title;
+      document.getElementById('hDesc').textContent = d.desc;
+      document.getElementById('heroImg').src = d.img;
+      document.getElementById('featGrid').innerHTML = d.feats.map(([t,p]) => `<div class="fcard"><b>${t}</b><p>${p}</p></div>`).join('');
+    }
+    setL((navigator.language||'').toLowerCase().startsWith('tr') ? 'tr' : 'en');
+  </script>
+</body>
+</html>
