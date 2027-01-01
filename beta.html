@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>90+1 — Android Kapalı Beta / Join Closed Beta</title>
+  <link rel="icon" href="icon.png" />
+  <style>
+    :root { --bg:#070F1A; --card:#0D1828; --em:#19E786; --ink:#F5F7FA; --mut:rgba(245,247,250,0.76); --line:rgba(25,231,134,0.28); }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { background:radial-gradient(ellipse 80% 45% at 50% 0%, rgba(25,231,134,0.16), transparent 65%), var(--bg); color:var(--ink); font-family:'Segoe UI',system-ui,-apple-system,sans-serif; line-height:1.6; padding:28px 20px 80px; }
+    .wrap { max-width:760px; margin:0 auto; }
+    .top { display:flex; align-items:center; justify-content:space-between; margin-bottom:26px; gap:12px; flex-wrap:wrap; }
+    .top a { color:var(--em); text-decoration:none; font-weight:800; display:flex; align-items:center; gap:12px; }
+    .top img { width:44px; height:44px; border-radius:11px; border:1px solid var(--line); }
+    .lang-sw button { cursor:pointer; background:rgba(255,255,255,0.06); color:var(--ink); border:1px solid rgba(255,255,255,0.16); padding:6px 13px; border-radius:999px; font-weight:800; font-size:12px; margin-left:4px; }
+    .lang-sw button.on { background:var(--em); color:#06131D; border-color:var(--em); }
+    .box { background:var(--card); border:1px solid var(--line); border-radius:26px; padding:34px 30px; box-shadow:0 24px 60px rgba(0,0,0,0.5); }
+    .pill { display:inline-block; padding:5px 13px; border-radius:999px; background:rgba(25,231,134,0.14); border:1px solid rgba(25,231,134,0.45); color:var(--em); font-size:12px; font-weight:800; letter-spacing:1.3px; margin-bottom:12px; }
+    h1 { font-size:clamp(28px,4.5vw,40px); font-weight:900; font-style:italic; line-height:1.05; margin-bottom:12px; text-transform:uppercase; }
+    h1 span { color:var(--em); }
+    .lead { color:var(--mut); font-size:16px; margin-bottom:26px; }
+    .step { background:rgba(255,255,255,0.03); border:1px solid rgba(255,255,255,0.1); border-radius:18px; padding:22px; margin-bottom:16px; }
+    .step-num { color:var(--em); font-weight:900; font-size:13px; letter-spacing:1px; text-transform:uppercase; margin-bottom:6px; }
+    .step h2 { font-size:19px; font-weight:800; margin-bottom:6px; }
+    .step p { color:var(--mut); font-size:14.5px; margin-bottom:14px; }
+    .btn { display:inline-flex; align-items:center; justify-content:center; gap:10px; width:100%; padding:14px 22px; border-radius:14px; font-weight:900; font-size:15px; text-decoration:none; transition:transform .15s; }
+    .btn:hover { transform:translateY(-2px); }
+    .btn.pri { background:var(--em); color:#06131D; box-shadow:0 10px 26px rgba(25,231,134,0.3); }
+    .btn.sec { background:rgba(25,231,134,0.14); color:var(--em); border:1.5px solid var(--em); }
+    .sub-link { display:block; text-align:center; margin-top:10px; color:var(--mut); font-size:13px; text-decoration:underline; }
+    .note { margin-top:18px; font-size:13.5px; color:rgba(245,247,250,0.62); text-align:center; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="top">
+      <a href="index.html"><img src="icon.png" alt="90+1" /><span id="backHome">← 90+1 Ana Sayfa</span></a>
+      <div class="lang-sw">
+        <button id="bTr" class="on" onclick="setL('tr')">TR</button>
+        <button id="bEn" onclick="setL('en')">EN</button>
+      </div>
+    </div>
+
+    <div class="box">
+      <span class="pill" id="pill">GOOGLE PLAY ERKEN ERİŞİM</span>
+      <h1 id="title">2 TIKLA <span>90+1</span> BETASINA KATIL</h1>
+      <p class="lead" id="lead">Android cihazında kullandığın aynı Google hesabıyla aşağıdaki 2 adımı sırayla tamamlayarak 90+1: Futbol Kariyeri kapalı betasını hemen indirebilirsin.</p>
+
+      <div class="step">
+        <div class="step-num" id="s1Num">ADIM 1 / 2</div>
+        <h2 id="s1Title">Google Test Grubuna Katıl</h2>
+        <p id="s1Desc">Açılan sayfada üstteki "Gruba katıl / Join group" butonuna tek tıkla (e-posta onayı beklemez, anında açılır).</p>
+        <a class="btn sec" href="https://groups.google.com/g/90plus1-testers" target="_blank" rel="noopener" id="s1Btn">1. Google Grubuna Katıl →</a>
+      </div>
+
+      <div class="step">
+        <div class="step-num" id="s2Num">ADIM 2 / 2</div>
+        <h2 id="s2Title">Test Kullanıcısı Ol ve Google Play’den İndir</h2>
+        <p id="s2Desc">Gruba katıldıktan sonra aşağıdaki bağlantıyı açıp "Test kullanıcısı ol / Become a tester" butonuna dokun ve oyunu Google Play’den indir.</p>
+        <a class="btn pri" href="https://play.google.com/apps/testing/com.adar.doksanartibir" target="_blank" rel="noopener" id="s2Btn">2. Google Play’de Testi Aç &amp; İndir →</a>
+        <a class="sub-link" href="https://play.google.com/store/apps/details?id=com.adar.doksanartibir" target="_blank" rel="noopener" id="s2Alt">Doğrudan Android Google Play Mağaza Bağlantısı</a>
+      </div>
+
+      <p class="note" id="note">İpucu: Oyunu indirdikten sonra en az 14 gün telefonunda yüklü tutarak tam sürüm çıkışına doğrudan destek olabilirsin. Teşekkürler!</p>
+    </div>
+  </div>
+
+  <script>
+    const COPY = {
+      tr: {
+        back:'← 90+1 Ana Sayfa', pill:'GOOGLE PLAY ERKEN ERİŞİM',
+        title:'2 TIKLA <span>90+1</span> BETASINA KATIL',
+        lead:'Android cihazında kullandığın aynı Google hesabıyla aşağıdaki 2 adımı sırayla tamamlayarak 90+1: Futbol Kariyeri kapalı betasını hemen indirebilirsin.',
+        s1Num:'ADIM 1 / 2', s1Title:'Google Test Grubuna Katıl',
+        s1Desc:'Açılan sayfada "Gruba katıl (Join group)" butonuna tek tıkla (onay beklemez, yetki anında tanımlanır).',
+        s1Btn:'1. Google Grubuna Katıl →',
+        s2Num:'ADIM 2 / 2', s2Title:'Test Kullanıcısı Ol ve Google Play’den İndir',
+        s2Desc:'Gruba katıldıktan sonra aşağıdaki bağlantıyı açıp "Test kullanıcısı ol" butonuna dokun ve oyunu indir.',
+        s2Btn:'2. Google Play’de Testi Aç & İndir →',
+        s2Alt:'Doğrudan Android Google Play Mağaza Bağlantısı',
+        note:'İpucu: Oyunu indirdikten sonra 14 gün telefonunda yüklü tutarak resmi çıkışımıza doğrudan destek olabilirsin. Teşekkürler!'
+      },
+      en: {
+        back:'← 90+1 Home', pill:'GOOGLE PLAY EARLY ACCESS',
+        title:'JOIN THE <span>90+1</span> CLOSED BETA IN 2 CLICKS',
+        lead:'Complete the 2 quick steps below using the same Google account signed into your Android phone’s Google Play Store.',
+        s1Num:'STEP 1 / 2', s1Title:'Join the Google Testers Group',
+        s1Desc:'Tap "Join group" on Google Groups (instant 1-click access, no manual approval wait).',
+        s1Btn:'1. Join Google Group →',
+        s2Num:'STEP 2 / 2', s2Title:'Opt-In & Download on Google Play',
+        s2Desc:'After joining the group, open the link below, tap "Become a tester", and install 90+1 from Google Play.',
+        s2Btn:'2. Opt-In & Download on Google Play →',
+        s2Alt:'Direct Android Google Play Store Link',
+        note:'Tip: Keeping the game installed on your device for 14 days helps unlock our global public launch. Thank you for testing!'
+      }
+    };
+    function setL(l) {
+      const c = COPY[l];
+      document.documentElement.lang = l;
+      document.getElementById('bTr').classList.toggle('on', l==='tr');
+      document.getElementById('bEn').classList.toggle('on', l==='en');
+      document.getElementById('backHome').textContent = c.back;
+      document.getElementById('pill').textContent = c.pill;
+      document.getElementById('title').innerHTML = c.title;
+      document.getElementById('lead').textContent = c.lead;
+      document.getElementById('s1Num').textContent = c.s1Num;
+      document.getElementById('s1Title').textContent = c.s1Title;
+      document.getElementById('s1Desc').textContent = c.s1Desc;
+      document.getElementById('s1Btn').textContent = c.s1Btn;
+      document.getElementById('s2Num').textContent = c.s2Num;
+      document.getElementById('s2Title').textContent = c.s2Title;
+      document.getElementById('s2Desc').textContent = c.s2Desc;
+      document.getElementById('s2Btn').textContent = c.s2Btn;
+      document.getElementById('s2Alt').textContent = c.s2Alt;
+      document.getElementById('note').textContent = c.note;
+    }
+    setL((navigator.language||'').toLowerCase().startsWith('tr') ? 'tr' : 'en');
+  </script>
+</body>
+</html>
